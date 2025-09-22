@@ -47,6 +47,7 @@ const StudentList: React.FC<Props> = ({ onEdit, keyword }) => {
                 <TableCell>#</TableCell>
                 <TableCell>Mã sinh viên</TableCell>
                 <TableCell>Tên sinh viên</TableCell>
+                 <TableCell>Tuổi</TableCell>
                 <TableCell>Giới tính</TableCell>
                 <TableCell>Hành động</TableCell>
               </TableRow>
@@ -57,6 +58,7 @@ const StudentList: React.FC<Props> = ({ onEdit, keyword }) => {
                   <TableCell>{i + 1}</TableCell>
                   <TableCell>{s.id}</TableCell>
                   <TableCell>{s.name}</TableCell>
+                  <TableCell>{s.age}</TableCell>
                   <TableCell>{s.gender}</TableCell>
                   <TableCell>
                     <div className="flex gap-2">

@@ -64,7 +64,7 @@ const StudentForm: React.FC<Props> = ({ onEdit }) => {
       newErrors.name = 'Tên sinh viên đã tồn tại';
     }
 
-    if (form.age === undefined || form.age < 0) {
+    if (form.age === undefined || form.age < 1) {
       newErrors.age = 'Tuổi không hợp lệ';
     }
 
